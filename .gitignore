@@ -1,0 +1,18 @@
+apw_plots/
+apw_visualization/
+ptt_dn_plots/
+old/
+output/
+segmentation/
+
+# cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+aaa_DEDP_TEST_251106.py
+
+
+
+
